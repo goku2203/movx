@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GokuStark — Loading…</title>
+<script>
+  var q = new URLSearchParams(location.search).get('view');
+  var mobile = q ? q === 'mobile' : /Mobi|Android|iPhone|iPod|Windows Phone|Opera Mini/i.test(navigator.userAgent);
+  location.replace((mobile ? 'mobile.html' : 'pc.html') + location.hash);
+</script>
+<noscript><a href="mobile.html">Mobile</a> • <a href="pc.html">PC</a></noscript>
+</head><body></body></html>
